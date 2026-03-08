@@ -1,1 +1,9 @@
 *.sh
+.env
+*.key
+.venv/
+__pycache__/
+*.pyc
+data/backups/
+git.json
+**/git.json
