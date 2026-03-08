@@ -1,3 +1,16 @@
 {
-  "servers": {}
+  "servers": {
+    "github": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "transport": "stdio",
+      "env": {
+        "PERSONAL_ACCESS_TOKEN": "GITHUB_PERSONAL_ACCESS_TOKEN"
+      },
+      "enabled": true
+    }
+  }
 }
